@@ -1,0 +1,14 @@
+"use client";import{a as p}from"./chunk-DTE7HHF4.js";import{a as A,b as E}from"./chunk-D7LJQ3RP.js";import{c as l}from"./chunk-OOJM4CTU.js";var e=l(A());var a=l(A());var G=typeof document<"u"?a.useLayoutEffect:a.useEffect,O=t=>t&&!Array.isArray(t)&&typeof t=="object",x=[],N={},C=p,g=(t,n=x)=>{let s=N;O(t)?(s=t,t=null,n="dependencies"in s?s.dependencies:x):O(n)&&(s=n,n="dependencies"in s?s.dependencies:x),t&&typeof t!="function"&&console.warn("First parameter must be a function or config object");let{scope:u,revertOnUpdate:f}=s,i=(0,a.useRef)(!1),o=(0,a.useRef)(C.context(()=>{},u)),m=(0,a.useRef)(L=>o.current.add(null,L)),h=n&&n.length&&!f;return h&&G(()=>(i.current=!0,()=>o.current.revert()),x),G(()=>{if(t&&o.current.add(t,u),!h||!i.current)return()=>o.current.revert()},n),{context:o.current,contextSafe:m.current}};g.register=t=>{C=t};g.headless=!0;var r=l(E()),I=({text:t="Your text goes here",path:n,className:s="",duration:u=21,reversed:f=!1,fontSize:i="17px",letterSpacing:o="normal",viewBox:m="0 0 240 240",pathScale:h=1})=>{let d=`text-path-curve-${(0,e.useId)().replace(/:/g,"")}`,S=(0,e.useRef)(null),y=(0,e.useRef)(null),v=(0,e.useRef)(null),T=(0,e.useRef)(null),P=(0,e.useRef)(null),[R,w]=(0,e.useState)(void 0),[$,j]=(0,e.useState)(!1);return(0,e.useEffect)(()=>{if(y.current&&P.current){let c=y.current.getTotalLength();P.current.getComputedTextLength()>c?w(c):w(void 0),j(!0)}},[t,n,i,o]),g(()=>{let c=p.timeline({repeat:-1,defaults:{ease:"none",duration:u}});c.fromTo(v.current,{attr:{startOffset:"0%"}},{attr:{startOffset:f?"-100%":"100%"}},0),c.fromTo(T.current,{attr:{startOffset:f?"100%":"-100%"}},{attr:{startOffset:"0%"}},0)},{scope:S,dependencies:[f,u]}),(0,r.jsx)("div",{ref:S,className:`text-path-container ${s}`,children:(0,r.jsxs)("svg",{viewBox:m,xmlns:"http://www.w3.org/2000/svg",className:"text-path-svg",style:{transform:`scale(${h})`},children:[(0,r.jsx)("defs",{children:(0,r.jsx)("path",{ref:y,id:d,d:n})}),(0,r.jsx)("text",{ref:P,fill:"none",stroke:"none",visibility:"hidden",fontSize:i,letterSpacing:o,"aria-hidden":"true",children:t}),(0,r.jsxs)("text",{fontSize:i,letterSpacing:o,style:{opacity:$?1:0},children:[(0,r.jsx)("textPath",{ref:v,href:`#${d}`,startOffset:"0%",textLength:R,lengthAdjust:"spacingAndGlyphs",children:t}),(0,r.jsx)("textPath",{ref:T,href:`#${d}`,startOffset:f?"100%":"-100%",textLength:R,lengthAdjust:"spacingAndGlyphs",children:t})]})]})})};I.displayName="TextPath";var Y=I;export{Y as default};
+/*! Bundled license information:
+
+@gsap/react/src/index.js:
+  (*!
+   * @gsap/react 2.1.2
+   * https://gsap.com
+   *
+   * Copyright 2008-2025, GreenSock. All rights reserved.
+   * Subject to the terms at https://gsap.com/standard-license or for
+   * Club GSAP members, the agreement issued with that membership.
+   * @author: Jack Doyle, jack@greensock.com
+  *)
+*/
