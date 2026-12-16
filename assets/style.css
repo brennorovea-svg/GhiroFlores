@@ -46,6 +46,15 @@ main{flex:1;position:relative}
 .menu a.alt{background:var(--pri);color:var(--pri-fg);border-color:var(--pri)}
 .menu a.alt::before{border-color:rgba(255,255,255,.7);background:transparent}
 .no-js .menu a{opacity:1;transform:none}.no-js .menu .fio{display:none}
+/* movimento das etiquetas: balançam no fio depois de cair e dão um tranco ao passar o mouse ou tocar */
+@keyframes tgSway{0%{rotate:-1.8deg}100%{rotate:1.8deg}}
+@keyframes tgPull{0%{rotate:0deg}18%{rotate:7deg}38%{rotate:-5deg}56%{rotate:3deg}74%{rotate:-1.5deg}100%{rotate:0deg}}
+@keyframes fioSway{0%{rotate:-.6deg}100%{rotate:.6deg}}
+.menu .fio{transform-origin:50% 0}
+.menu.open .fio{animation:fioSway 2.6s ease-in-out 700ms infinite alternate}
+.menu.open a{animation:tgSway 2.6s ease-in-out infinite alternate}
+.menu.open a:nth-child(2){animation-delay:700ms}.menu.open a:nth-child(3){animation-delay:850ms;animation-duration:2.9s}.menu.open a:nth-child(4){animation-delay:1000ms;animation-duration:2.4s}.menu.open a:nth-child(5){animation-delay:1150ms;animation-duration:3.1s}.menu.open a:nth-child(6){animation-delay:1300ms;animation-duration:2.7s}.menu.open a:nth-child(7){animation-delay:1450ms;animation-duration:3s}
+.menu.open a:hover,.menu.open a:focus-visible,.menu.open a:active{animation:tgPull 900ms cubic-bezier(.3,.7,.4,1) 1 both}
 .scrim{position:fixed;inset:0;background:#000;opacity:.45;z-index:4}
 .no-js .menu{position:static;flex-direction:row;flex-wrap:wrap}
 
