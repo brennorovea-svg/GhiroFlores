@@ -193,7 +193,7 @@ main{flex:1;position:relative}
  .pp>.art-w{position:static;max-width:420px}
  .pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px}
  .hero>.w,.pp,.qs{grid-template-columns:1fr}
- .mk{max-width:96px;order:-1;justify-self:start}
+ .mk{max-width:96px;order:-1;justify-self:start;transform:none}
  .hero>.w{gap:14px}
  .form .two,.steps3{grid-template-columns:1fr}
  .card .ds{display:none}

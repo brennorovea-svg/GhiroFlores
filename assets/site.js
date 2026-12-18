@@ -28,7 +28,7 @@ if(hero){
   const t=ws.length*80+300;
   [hero.querySelector(".cta")].forEach((e,i)=>up(e,t+i*70));
   ems.forEach((e,i)=>setTimeout(()=>e.classList.add("on"),t+i*260));
-  const mk=hero.querySelector(".mk");if(mk)mk.animate([{opacity:0,transform:"rotate(-10deg) scale(.8)"},{opacity:1,transform:"rotate(6deg) scale(1)"}],{duration:900,delay:200,easing:EZ,fill:"backwards"});
+  const mk=hero.querySelector(".mk");if(mk)mk.animate([{opacity:0,transform:"rotate(-10deg) scale(.8)"},{opacity:1,transform:getComputedStyle(mk).transform}],{duration:900,delay:200,easing:EZ,fill:"backwards"});
  }
 }
 
