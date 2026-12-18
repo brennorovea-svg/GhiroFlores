@@ -25,9 +25,12 @@ main{flex:1;position:relative}
 .hd{position:relative;z-index:5}
 .hd .w{display:flex;align-items:center;gap:20px;padding-block:14px;position:relative;max-width:none}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
-.brand img{height:58px;width:auto}
+.brand img{height:78px;width:auto}
 .brand b{display:block;font-size:1.55rem;font-weight:500;line-height:1}
-.brand small{display:block;letter-spacing:.24em;text-transform:uppercase;font-size:.62rem;margin-top:4px;color:var(--mut)}
+.brand small{display:block;letter-spacing:.24em;text-transform:uppercase;font-size:.68rem;font-weight:600;color:var(--pri,#596338);align-self:flex-end;margin:0 0 12px -4px}
+.hb .brand small{color:#24406B}
+.lojas{margin-top:22px}.lojas .kick{display:block;margin-bottom:10px}
+.lojas .cta{display:flex;flex-wrap:wrap;gap:10px}
 .burger{margin-left:auto;width:48px;height:48px;border-radius:var(--rb);border:1px solid currentColor;background:transparent;color:inherit;display:grid;place-content:center;gap:5px;cursor:pointer}
 .burger span{display:block;width:20px;height:2px;background:currentColor;transition:transform 300ms var(--ez),opacity 180ms}
 .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -197,7 +200,7 @@ main{flex:1;position:relative}
  .hero>.w{gap:14px}
  .form .two,.steps3{grid-template-columns:1fr}
  .card .ds{display:none}
- .brand img{height:46px}.brand b{font-size:1.3rem}
+ .brand img{height:60px}.brand b{font-size:1.3rem}
  .ft .w,.home .ft .w{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
